@@ -1,207 +1,152 @@
 # Privacy Policy for ImpCalc
 
-**Last Updated:** January 2026
-
-## Introduction
-
-Welcome to ImpCalc ("the App"). We are committed to protecting your privacy and ensuring you have a positive experience on our platform. This Privacy Policy explains our data practices, what information we collect, how we use it, and your rights regarding your data.
-
-## 1. Information We Collect
-
-### 1.1 Usage Data
-We collect non-personal analytics data to understand how users interact with the App, including:
-- App crashes and performance metrics
-- Feature usage statistics
-- Session duration and frequency
-- Device information (OS version, device type)
-
-### 1.2 User-Generated Content
-- Photos, videos, and files you store in the App (stored locally on your device)
-- Notes you create (stored locally on your device)
-- Folder and file organization preferences
-
-### 1.3 Premium Purchase Data
-- In-app purchase transaction records (for premium unlock feature)
-- Purchase status and license information
-- Transaction identifiers for refund requests
-
-### 1.4 Device Information
-- Device model and OS version
-- App version
-- Unique device identifiers (where applicable)
-
-## 2. How We Use Your Information
-
-Your data is used for the following purposes:
-
-- **Service Delivery:** Providing core App functionality (file storage, notes, calculations)
-- **Analytics:** Improving App performance and user experience
-- **Premium Features:** Managing in-app purchase verification and premium unlock status
-- **Technical Support:** Diagnosing issues and providing customer support
-- **Legal Compliance:** Complying with applicable laws and regulations
-
-## 3. Data Storage & Security
-
-### 3.1 Local Storage
-Your data (photos, videos, files, notes) is stored **locally on your device** You maintain full control over this data.
-
-### 3.2 Cloud Services (if applicable)
-Any data transmitted to our servers is encrypted in transit and at rest using industry-standard security protocols (TLS 1.2 or higher).
-
-### 3.3 Third-Party Services
-We use the following third-party services:
-- **Firebase Analytics:** For usage analytics and crash reporting
-- **Google Play Services:** For in-app purchase verification and billing
-- **Firebase Remote Config:** For feature management and A/B testing
-
-These services may collect certain information as described in their respective privacy policies.
-
-## 4. Data Sharing
-
-We do **NOT** share your personal information with third parties, except:
-
-- **Service Providers:** Companies that assist us in providing the App (e.g., Firebase, Google Play)
-- **Legal Requirements:** If required by law or legal process
-- **Your Consent:** Only if you explicitly consent to sharing specific information
-
-We do NOT:
-- Sell your data to advertisers or marketers
-- Display advertisements in the App
-- Require online account creation
-- Collect email addresses or personally identifiable information (unless you voluntarily provide it)
-
-## 5. Important Disclaimer on Data Loss Prevention
-
-**DISCLAIMER:** The developers are not responsible for any data loss or damage caused by the use of this application. Use at your own risk.
-
-**IMPORTANT - DATA BACKUP RECOMMENDATION:** To prevent data loss from system failures, device damage, accidental deletion, or app malfunction, we **strongly recommend backing up your files to multiple locations**, such as:
-
-- Cloud storage services (Google Drive, OneDrive, Dropbox, iCloud)
-- External storage devices (USB drives, external hard drives)
-- Secondary device or computer
-- Regular automated backups
-
-**Backing up your data to multiple locations ensures your information remains safe even if one storage location fails or the primary device is damaged.** This is especially important for important photos, videos, and notes stored in the App.
-
-By using ImpCalc, you acknowledge:
-- Your data is stored locally on your device
-- We are not responsible for unrecoverable data loss
-- Regular backups are your responsibility
-- System failures, accidental deletion, or device damage may result in permanent data loss
-
-## 6. User Rights
-
-Depending on your location, you may have the following rights:
-
-- **Access:** The right to request what personal data we hold about you
-- **Correction:** The right to correct inaccurate information
-- **Deletion:** The right to request deletion of your data (with exceptions for legally required records)
-- **Portability:** The right to receive your data in a structured, portable format
-- **Opt-Out:** The right to opt out of analytics collection
-
-To exercise these rights, please contact us at the address provided in the Contact section.
-
-## 7. Children's Privacy
-
-ImpCalc is not intended for children under 13 years old. We do not knowingly collect information from children under 13. If we become aware that a child under 13 has provided us with personal information, we will take steps to delete such information and terminate the child's account.
-
-## 8. Analytics & Crash Reporting
-
-We use **Firebase Analytics and Crashlytics** to:
-- Monitor App performance
-- Identify and fix crashes
-- Understand feature usage
-- Improve user experience
-
-You can disable analytics collection in your device settings, though this may limit our ability to improve the App.
-
-## 9. In-App Purchases
-
-The App offers a "Premium Unlock" in-app purchase that:
-- Removes usage limits (unlimited folders, files, notes)
-- Is a one-time purchase
-- Is managed through Google Play Billing
-- Payment information is processed by Google, not by us
-
-Your purchase status is verified through Google Play Services. Refund requests should be made through Google Play within the applicable refund period.
-
-## 10. California Privacy Rights (CCPA)
-
-If you are a California resident, you have the right to:
-- Know what personal information is collected, used, shared, or sold
-- Delete personal information collected from you
-- Opt-out of the sale or sharing of your personal information
-
-To exercise these rights, contact us using the information in the Contact section.
-
-## 11. European Privacy Rights (GDPR)
-
-If you are located in the European Union, your data is protected under GDPR. Your rights include:
-- The right to access your personal data
-- The right to correct or update your data
-- The right to delete your data ("right to be forgotten")
-- The right to restrict processing
-- The right to data portability
-- The right to object to processing
-
-To exercise GDPR rights, please contact us at the address below.
-
-## 12. Data Retention
-
-- **Local User Data:** Stored on your device until you delete the App or manually remove it
-- **Analytics Data:** Retained for up to 12 months
-- **Purchase Records:** Retained for the duration required by applicable law and payment processors
-- **Crash Reports:** Retained for 90 days for debugging purposes
-
-## 13. Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time to reflect changes in our practices or applicable laws. We will notify you of material changes by:
-- Posting the updated policy in the App
-- Updating the "Last Updated" date at the top of this document
-
-Your continued use of the App after changes constitute your acceptance of the updated Privacy Policy.
-
-## 14. Terms of Service
-
-By using ImpCalc, you agree to comply with these terms and conditions. The App is provided "as is" without warranties of any kind. Use at your own risk.
-
-## 15. Contact
-
-For questions, concerns, or to exercise your privacy rights, please contact:
-
-**Clumsy Lab Team**
-
-- clumsylab_support@icloud.com 
-
+**Last Updated:** 2 September 2026
+**Applies to:** the iOS and Android versions of ImpCalc
 
 ---
 
-## Summary for Google Play Store
-
-**What We Collect:**
-- Usage analytics (non-personal)
-- Device information
-- Purchase transaction records
-- User-generated content (stored locally on your device)
-
-**What We DON'T Do:**
-- Sell or share your data
-- Display advertisements
-- Require online account creation
-- Collect email or phone numbers (unless voluntarily provided)
-
-**Your Backups Are Your Responsibility:**
-- Data stored locally on your device
-- Backup to cloud services or external storage recommended
-- We are not responsible for data loss
-
-**Your Rights:**
-- Access, correct, or delete your personal data
-- Opt out of analytics
-- Contact us with privacy concerns
+**In short:** your files never leave your device. Everything you save in the vault is
+stored locally, in the app's private storage. We run no servers, hold no accounts, and
+have no way to see, upload or recover your content. We collect anonymous usage statistics
+only, and we show no ads.
 
 ---
 
-**ImpCalc - Calculator & Secret Vault**
+## 1. Who We Are
 
-*Protecting your privacy. Securing your data. Empowering your control.*
+ImpCalc ("the App") is published by the Clumsy Lab team. For any privacy question, or to
+exercise the rights described below, contact us at **clumsylab_support@icloud.com**.
+
+## 2. What Stays on Your Device
+
+Everything you put in the vault is stored **only** on your device, in the App's private
+storage area, and is never transmitted to us or anyone else:
+
+- Photos, videos, files and documents you add
+- Text notes you write
+- Folder names and how you organise them
+- Your PIN codes
+
+We operate no servers for this content. We cannot access it, cannot recover it, and cannot
+reset your PIN. There is no account to sign in to and no cloud copy.
+
+## 3. What We Collect
+
+The App uses **Google Firebase Analytics** to understand how it is used in aggregate, and
+**Firebase Remote Config** to adjust settings without shipping an update. This data is
+anonymous and is not linked to your identity.
+
+### Collected
+
+| Data | Purpose |
+| --- | --- |
+| Screens viewed, and feature events such as `folder_created` | Understand which features people use |
+| Counts of folders and files | Understand typical usage volume |
+| Device model, OS version, language, region | Compatibility and diagnostics |
+| App version and performance data | Find and fix defects |
+
+### Never Collected
+
+- The contents of your photos, videos, files or notes
+- Your file names or folder names
+- Your PIN codes
+- Your name, email address, phone number or contacts
+- Your precise location
+- Advertising identifiers
+
+Analytics record *that* a file was added and its broad type — never what the file is or
+what it contains.
+
+## 4. Advertising and Tracking
+
+**ImpCalc shows no advertisements.** We do not track you across other apps or websites,
+and we do not sell or share your data with advertisers, marketers or data brokers. On iOS
+the App does not ask for permission to track, because it does not track. On Android the
+App explicitly removes the advertising ID permission.
+
+## 5. Purchases
+
+The App offers one optional purchase, **Premium Unlock**: a single one-time payment that
+removes the limits on folders and files and enables text notes.
+
+Payment is handled entirely by **Apple** on iOS and **Google Play** on Android, depending
+on where you installed the App. We never see or store your card or billing details. The
+App keeps only a local record of whether Premium is unlocked, and confirms that
+entitlement with the relevant store. Refunds are requested through Apple or Google under
+their own policies.
+
+## 6. Permissions
+
+| Permission | Why the App asks |
+| --- | --- |
+| Camera | Take a photo or video straight into the vault |
+| Photo library | Import existing photos, and export them back if you choose |
+| Microphone | Record audio as part of a video you capture |
+| Files and storage | Import documents, and export them when you ask |
+
+Each permission is requested only when you first use that feature, and you can decline or
+revoke it in your device settings. Media you import is copied into the App's private
+storage; the App does not browse your library in the background.
+
+## 7. Third-Party Services
+
+The App includes Google Firebase (Analytics and Remote Config), whose data handling is
+governed by [Google's privacy documentation](https://firebase.google.com/support/privacy).
+Purchases are processed by the App Store or Google Play under their own privacy policies.
+The Firebase SDK bundles Google measurement libraries; the App uses none of their
+advertising features.
+
+We share your information with no one else. We may disclose information if required by law
+or valid legal process.
+
+## 8. Back Up Your Files — Please Read
+
+> **Your vault exists only on your device.** If you delete the App, clear its data, or use
+> *Delete App Cache* in Settings, everything in the vault is permanently erased. We hold no
+> copy and cannot restore it.
+>
+> Device loss, damage, theft or failure will also destroy the contents of the vault.
+>
+> Keep your own backups of anything important — cloud storage such as iCloud, Google Drive,
+> OneDrive or Dropbox, an external drive, or a second device. Backing up to more than one
+> place is the only protection against permanent loss.
+
+The App is provided "as is", without warranties of any kind. To the extent permitted by
+law, we are not liable for data loss or damage arising from use of the App. Keeping
+backups is your responsibility.
+
+## 9. Your Data and Your Rights
+
+Because your vault content stays on your device, you control it entirely: delete individual
+items, use *Delete App Cache* in Settings to erase everything, or uninstall the App.
+Anonymous analytics are retained by Google for a limited period under Firebase's policies;
+purchase records are held by Apple or Google as their policies require.
+
+Under the **GDPR**, and under the **CCPA** if you are a California resident, you have
+rights of access, correction, deletion, portability, restriction and objection, and the
+right to opt out of the sale or sharing of personal information — we do not sell or share
+it. As we hold no data that identifies you, most requests are satisfied by the on-device
+controls above. You can also turn off analytics collection in your device settings.
+
+For anything else, contact **clumsylab_support@icloud.com**. You may also complain to your
+national data protection authority — in Bulgaria, the Commission for Personal Data
+Protection (КЗЛД).
+
+## 10. Children
+
+ImpCalc is not directed at children under 13, or the equivalent minimum age in your
+country, and we do not knowingly collect data from them. If you believe a child has
+provided us with personal information, contact us and we will delete it.
+
+## 11. Changes to This Policy
+
+We may update this policy to reflect changes in our practices or in applicable law. The
+date above will change, and significant changes will be noted in the App's release notes.
+Continued use of the App after an update constitutes acceptance of the revised policy.
+
+---
+
+**ImpCalc — Calculator & Secret Vault**, published by the Clumsy Lab team.
+Questions: **clumsylab_support@icloud.com**
+
+*Your files stay yours.*
